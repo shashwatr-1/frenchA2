@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --card: #ffffff;
+  --border: rgb(229 231 235);
+}
+.card { @apply rounded-2xl border shadow-sm bg-white; border-color: var(--border); }
+.btn { @apply inline-flex items-center gap-2 rounded-2xl px-3 py-2 border bg-white hover:bg-gray-50; border-color: var(--border); }
+.btn-primary { @apply bg-indigo-600 text-white hover:bg-indigo-700 border-indigo-600; }
+.badge { @apply inline-flex items-center rounded-full border px-2 py-0.5 text-xs; border-color: var(--border); }
+.input { @apply rounded-xl border px-3 py-2 w-full; border-color: var(--border); }
+.textarea { @apply rounded-xl border px-3 py-2 w-full; border-color: var(--border); }
+.checkbox { @apply w-4 h-4 rounded border; border-color: var(--border); }
+.progress { @apply h-2 w-full rounded bg-gray-200 overflow-hidden; }
+.progress > span { @apply block h-full bg-indigo-600; }
+.tablist { @apply grid grid-cols-6 gap-2; }
+.tab { @apply text-sm rounded-xl border px-3 py-2 text-center bg-white hover:bg-gray-50; border-color: var(--border); }
+.tab.active { @apply bg-indigo-600 text-white; border-color: transparent; }
+.select { @apply rounded-xl border px-3 py-2; border-color: var(--border); }
+.tooltip { @apply text-xs; }
